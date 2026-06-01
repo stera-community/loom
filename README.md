@@ -67,4 +67,4 @@ Pay-as-you-go. No subscription, no monthly fee, no expiring credits — one depo
 
 ---
 
-<div align="center">© 2026 BeeSmarter AB · Made in Sweden 🇸🇪</div>
+<div align="center">© 2026 Top Science &amp; Tech · Made in Sweden 🇸🇪</div>
